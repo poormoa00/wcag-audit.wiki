@@ -11,8 +11,8 @@ _**De lighthouse test heeft de volgende problemen ondervonden: **_
 
  1. Dit betekent: De computer weet niet wat er op een plaatje staat. Er moet een beschrijving bij het plaatje komen zodat mensen die het niet kunnen zien, weten wat er is afgebeeld. 
 
-Oplossing: Voeg altijd een beschrijvende alt-tekst toe aan het <img>-element.
-Voorbeeld in code: <img src="afbeelding.jpg" alt="Beschrijving van de afbeelding">
+Oplossing: Voeg altijd een beschrijvende alt-tekst toe aan het :<img>-element:.
+Voorbeeld in code: :<img src="afbeelding.jpg" alt="Beschrijving van de afbeelding">:
 
 
  - Links hebben geen herkenbare naam
@@ -20,7 +20,7 @@ Voorbeeld in code: <img src="afbeelding.jpg" alt="Beschrijving van de afbeelding
  2. Dit betekent: Sommige knoppen of links op de pagina vertellen niet duidelijk wat ze doen. Het is alsof je op een knop klikt zonder te weten waar die je naartoe brengt.
 
 Oplossing: Geef links beschrijvende tekst, zodat gebruikers weten waar de link naartoe gaat zonder te klikken.
-Voorbeeld in code: <a href="pagina.html">Lees meer over ons product</a>
+Voorbeeld in code: :<a href="pagina.html">Lees meer over ons product</a>:
 
 
  - De contrastverhouding van achtergrond- en voorgrondkleuren is niet voldoende
