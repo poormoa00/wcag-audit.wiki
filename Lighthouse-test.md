@@ -5,7 +5,9 @@ Ik heb een lighthouse test gedaan op de website van mijn [voetbalvereniging](htt
 
 Uit het report is gebleken dat de website een toegankelijkheid score heeft gekregen van 85. 
 
-_**De lighthouse test heeft de volgende problemen ondervonden: **_
+
+
+_** De lighthouse test heeft de volgende problemen ondervonden: **_
 
  - Afbeeldingselementen hebben geen [alt]-kenmerken
 
@@ -41,6 +43,9 @@ Oplossing: Zorg ervoor dat de headers in de juiste volgorde worden gebruikt. Beg
 Voorbeeld in code: h1 Hoofdtitel /h1
                    h2 Subkop /h2
                    h3 Kleine subkop /h3
+
+
+
 
 
 _**Dit zijn de geslaagde controles van de lighthouse test:**_
